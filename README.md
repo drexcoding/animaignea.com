@@ -3,9 +3,12 @@
 Anima Ignea Ltd website. Plain static HTML and CSS for GitHub Pages: no build
 step, no JavaScript, no cookies, no analytics, no external requests.
 
-**Status:** not published yet. The live site is still on IONOS. GitHub Pages is
-not enabled and there is deliberately no `CNAME` file. Do not add one until the
-switch is decided.
+**Status:** live at https://www.animaignea.com, served by GitHub Pages from
+`main` (root). The custom domain is set in the repository's Pages settings and
+HTTPS is enforced. DNS is managed at IONOS: four `A` records for the apex
+(185.199.108.153 to 185.199.111.153), `CNAME www` to `drexcoding.github.io`, and
+the GitHub domain-verification TXT record. The mail records (MX, SPF, DKIM,
+DMARC) must not be touched while email is still hosted at IONOS.
 
 ## Structure
 
