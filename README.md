@@ -25,8 +25,8 @@ The URLs match the old IONOS site, so existing links keep working:
 
 - `assets/css/site.css`: the one shared stylesheet.
 - `assets/fonts/`: Syne and Figtree, self-hosted (SIL Open Font License, see the `*-OFL.txt` files).
-- `assets/img/`: logo (from the original site, recoloured), Open Graph image.
-- `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`.
+- `assets/img/`: the new Anima Ignea logo (flame in a circle, horizontal and vertical versions) and the Open Graph image.
+- `favicon.svg`, `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`.
 - `docs/original-content/`: a copy of every page of the old site (text and simplified
   markup) plus an audit (`README.md`) listing the old images, colours and fonts.
 
